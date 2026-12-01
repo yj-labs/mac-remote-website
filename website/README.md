@@ -12,7 +12,7 @@ python3 -m http.server 8877 --directory website
 
 打开 `http://localhost:8877`。不要使用 `8765`：它是 Mac Remote 服务端的默认端口，会造成 App 启动失败。
 
-首屏使用实际运行并已连接的 iOS 遥控页，以及 Mac 偏好设置的「控制」页，使用 CSS 设备外框组合展示。下方展示已连接的键盘页。截图里的控件和连接状态不重绘；设备名称按用户要求原样展示。网站仅保存经过处理的 WebP 展示副本，无损原图留在 App 私有仓库的 `docs/references/website/`。
+首屏使用实际运行并已连接的 iOS 遥控页，以及 Mac 偏好设置的「控制」页，使用 CSS 设备外框组合展示。下方展示已连接的键盘页。截图里的控件和连接状态不重绘；设备名称按用户要求原样展示。网站使用 WebP 展示副本，无损原图统一保存在本仓库的 `docs/references/website/`，不随 Pages 上传。
 
 手势演示直接叠加于遥控截图的真实触控板内，可选择单指移动、轻点点击和双指滚动，也可暂停；支持键盘切换和减少动态效果偏好，不实际操作 Mac。可选场景图提示词见 `docs/image-generation/WEBSITE_PENDING.md`。
 
