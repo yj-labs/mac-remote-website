@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>MacRemote 更新</title>
+    <item>
+      <title>MacRemote 1.2.0</title>
+      <sparkle:version>20261130092719</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;- 支持安装登录服务，让已配对的 iPhone 在退出登录后继续操作 Mac 登录界面。&lt;br&gt;- 新增登录服务权限管理，统一在权限页面完成授权，并显示真实授权状态。&lt;br&gt;- 锁屏时保持屏幕连接，采集中断后自动尝试恢复，改善锁屏后的鼠标移动。&lt;br&gt;- 新增检查更新和应用内下载安装，可选择自动检查新版本，安装前由用户确认。&lt;br&gt;- 检测登录服务版本，服务需要升级时提供单独的管理员更新入口。&lt;br&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/yj-labs/mac-remote-website/releases/download/mac-v1.2.0/MacRemote-macOS-1.2.0-20261130092719-universal.zip" length="3029856" type="application/octet-stream" sparkle:edSignature="0u958Nt6aArWMk7xvPph1RsQlYt4z41bUc0bLL0HfTpI/Ts51fgNfbY6FEKylgcRe83CS2TgbXfr5nIvTTAVAw==" sparkle:os="macos" />
+    </item>
+  </channel>
+</rss>
