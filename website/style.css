@@ -728,7 +728,7 @@ animation:none!important;
 .gesture-tabs button[aria-selected=true] { background: var(--green); color: #07150b; border-color: var(--green); }
 .motion-toggle[hidden] { display: none; }
 .motion-toggle { display: block; padding: 0; margin-top: 12px; font-size: 11px; color: #8f939d; background: none; border: 0; }
-.gesture-demo { position: absolute; left: 6.5%; right: 6.5%; top: 18.5%; height: 44.8%; border-radius: 7%; overflow: hidden; pointer-events: none; }
+.gesture-demo { position: absolute; left: 6.5%; right: 6.5%; top: 18.8%; height: 44.6%; border-radius: 7%; overflow: hidden; pointer-events: none; }
 .gesture-scene { position: absolute; inset: 0; overflow: hidden; }
 .gesture-finger { position: absolute; top: 48%; left: 38%; width: 26px; height: 26px; border-radius: 50%; background: #69c89b25; border: 1px solid #34c75966; box-shadow: 0 0 0 9px #34c75905; }
 .finger-two { display: none; left: 53%; }
@@ -777,4 +777,26 @@ animation:none!important;
 }
 @media (prefers-reduced-motion: reduce) {
  .gesture-demo * { animation: none!important; }
+}
+
+/* 屏幕与应用功能展示沿用真实截图，不裁掉工具栏或重绘控件。 */
+.screen-showcase .section-heading { position: static; max-width: 720px; }
+.landscape-shot { margin: 45px 0 0; }
+.landscape-shot img,.quality-shot img { display: block; width: 100%; height: auto; border-radius: 24px; border: 1px solid var(--line); box-shadow: 0 25px 65px #0004; }
+.landscape-shot figcaption,.quality-shot figcaption { margin-top: 15px; color: var(--muted); font-size: 12px; text-align: center; line-height: 1.8; }
+.screen-details { display: grid; grid-template-columns: 1fr 1.1fr; gap: 55px; align-items: center; margin-top: 55px; }
+.screen-details h3 { font-size: 21px; font-weight: 600; margin: 28px 0 12px; }
+.screen-details p,.apps-showcase p:not(.eyebrow) { font-size: 14px; line-height: 1.95; color: var(--muted); }
+.screen-details .quiet-note { font-size: 12px; }
+.quality-shot { margin: 0; }
+.apps-showcase { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 90px; }
+.apps-product { width: 270px; margin: 0 auto; }
+.apps-product img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 35px; box-shadow: 0 25px 65px #0004; }
+@media(max-width: 900px) { .screen-details { gap: 28px; } .apps-showcase { gap: 40px; } }
+@media(max-width: 600px) {
+ .screen-details,.apps-showcase { grid-template-columns: 1fr; gap: 28px; }
+ .screen-details { margin-top: 25px; }
+ .landscape-shot { margin-top: 28px; }
+ .landscape-shot img,.quality-shot img { border-radius: 12px; }
+ .apps-product { width: 235px; }
 }
